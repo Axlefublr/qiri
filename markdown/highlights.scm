@@ -14,6 +14,8 @@
   (fenced_code_block)
 ] @markup.raw.block
 
+(fenced_code_block (info_string) @label) @source
+
 (info_string) @label
 
 [
