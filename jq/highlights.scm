@@ -36,7 +36,7 @@
 [
   "\\("
   ")"
-] @special
+] @punctuation.bracket
 
 ; Format
 (format) @attribute
