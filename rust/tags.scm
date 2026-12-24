@@ -16,9 +16,6 @@
 (enum_item
   name: (type_identifier) @name) @definition.enum
 
-(enum_variant
-  name: (identifier) @name) @definition.struct
-
 (type_item
   name: (type_identifier) @name) @definition.type
 
